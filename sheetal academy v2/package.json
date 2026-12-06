@@ -1,15 +1,16 @@
 {
-  "name": "sheetal-academy-backend",
+  "name": "sheetal-academy",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Backend API for Sheetal Academy website (enquiries).",
-  "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "server": "node \"sheetal academy v2/server.js\"",
+    "backend": "node --watch \"sheetal academy v2/server.js\""
   },
-  "engines": {
-    "node": ">=18"
+  "devDependencies": {
+    "vite": "^7.2.4"
   }
 }
